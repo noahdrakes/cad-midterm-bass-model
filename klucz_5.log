@@ -1,0 +1,23 @@
+﻿Creo-Inventor Import Log File
+Processing began at: Sat Oct 11 12:02:06 2025
+
+Inventor file : C:\Users\14049\Documents\CAD\module6_midterm_update_drakes\KLUCZ_5.ipt
+Skipped reserved parameter name : d0
+Skipped reserved parameter name : d1
+Skipped reserved parameter name : d3
+Skipped reserved parameter name : d8
+Skipped reserved parameter name : d9
+Skipped reserved parameter name : d10
+Skipped reserved parameter name : d11
+Skipped reserved parameter name : d13
+Skipped reserved parameter name : d14
+-----------------------------------------------------------------------------
+Datum Entity Details :    Name               Count
+-----------------------------------------------------------------------------
+                          Datum Plane         3
+                          Datum Axes          3
+                          Datum Point         1
+-----------------------------------------------------------------------------
+Processing finished at: Sat Oct 11 12:02:07 2025
+Total processing time: 00:00:01.
+
